@@ -85,7 +85,7 @@ export const PROFILE = {
     'I build modern applications, scalable backend systems and interactive digital experiences. I enjoy transforming ideas into products that solve real problems.',
   location: 'Delhi, India',
   email: 'ritikra3rrr@gmail.com',
-  portrait: '/assets/aistudio/my_pic_1_dd0293ea.jpeg',
+  portrait: `${import.meta.env.BASE_URL}assets/aistudio/my_pic_1_dd0293ea.jpeg`,
   portraitAlt: 'Portrait of Ritik Raj, Software Developer',
   socials: {
     github: 'https://github.com/ritikraj07',
@@ -225,28 +225,28 @@ export const PROJECTS: ProjectItem[] = [
     ],
     screenshots: [
       {
-        src: '/assets/aistudio/dayly3_57bd880b.jpeg',
+        src: `${import.meta.env.BASE_URL}assets/aistudio/dayly3_57bd880b.jpeg`,
         alt: 'Dayly dark mode main task dashboard showing date selector and filters',
         caption: 'Daily task planner with date navigation, status tabs, search, and voice input',
         shortLabel: 'Planner',
         theme: 'dark',
       },
       {
-        src: '/assets/aistudio/dayly4_5307f9a5.jpeg',
+        src: `${import.meta.env.BASE_URL}assets/aistudio/dayly4_5307f9a5.jpeg`,
         alt: 'Dayly light mode Activity and Progress screen with streak stats and 15-week heatmap',
         caption: 'Activity & Progress view featuring streak counters, goal ring, and 15-week heatmap',
         shortLabel: 'Analytics',
         theme: 'light',
       },
       {
-        src: '/assets/aistudio/dayly2_64e463a6.jpeg',
+        src: `${import.meta.env.BASE_URL}assets/aistudio/dayly2_64e463a6.jpeg`,
         alt: 'Dayly onboarding notification permission modal in dark theme',
         caption: 'Welcome onboarding flow introducing reminder notifications',
         shortLabel: 'Onboarding',
         theme: 'dark',
       },
       {
-        src: '/assets/aistudio/dayly1_72563315.jpeg',
+        src: `${import.meta.env.BASE_URL}assets/aistudio/dayly1_72563315.jpeg`,
         alt: 'Dayly published listing on Google Play Store by Ritik Raj',
         caption: 'Live Google Play Store listing — 15 MB, Productivity category, Rated 3+',
         shortLabel: 'Play Store',
@@ -287,35 +287,35 @@ export const PROJECTS: ProjectItem[] = [
     ],
     screenshots: [
       {
-        src: '/assets/aistudio/omegly1_ebf8ed4c.png',
+        src: `${import.meta.env.BASE_URL}assets/aistudio/omegly1_ebf8ed4c.png`,
         alt: 'Omegly landing page featuring headline and live chat preview card',
         caption: 'Landing page explaining instant anonymous chat with live conversation preview',
         shortLabel: 'Landing',
         theme: 'dark',
       },
       {
-        src: '/assets/aistudio/omgly4_c6475ef9.png',
+        src: `${import.meta.env.BASE_URL}assets/aistudio/omgly4_c6475ef9.png`,
         alt: 'Omegly active real-time chat screen between Stranger and user',
         caption: 'Real-time Socket.IO messaging session with timestamps and quick Next/Stop controls',
         shortLabel: 'Live Chat',
         theme: 'dark',
       },
       {
-        src: '/assets/aistudio/omgly3_a80d5c89.png',
+        src: `${import.meta.env.BASE_URL}assets/aistudio/omgly3_a80d5c89.png`,
         alt: 'Omegly preferences modal showing gender, country, age slider, and safety checkboxes',
         caption: 'Matching preferences modal with gender, country, age range slider, and guidelines',
         shortLabel: 'Filters',
         theme: 'dark',
       },
       {
-        src: '/assets/aistudio/omegly4_c8885d57.png',
+        src: `${import.meta.env.BASE_URL}assets/aistudio/omegly4_c8885d57.png`,
         alt: 'Omegly searching state with animated radar and elapsed search timer',
         caption: 'Live matchmaking search state connected to the Socket.IO server',
         shortLabel: 'Matching',
         theme: 'dark',
       },
       {
-        src: '/assets/aistudio/omegly2_6fe68e69.png',
+        src: `${import.meta.env.BASE_URL}assets/aistudio/omegly2_6fe68e69.png`,
         alt: 'Omegly lobby screen displaying active matching filters and Find a stranger action',
         caption: 'Pre-chat lobby summarizing active preferences before starting a session',
         shortLabel: 'Lobby',
@@ -350,14 +350,14 @@ export const PROJECTS: ProjectItem[] = [
     ],
     screenshots: [
       {
-        src: '/assets/aistudio/video_downloader_1_4e25e6d0.png',
+        src: `${import.meta.env.BASE_URL}assets/aistudio/video_downloader_1_4e25e6d0.png`,
         alt: 'Media Downloader Chrome extension popup active on a YouTube video page',
         caption: 'Extension popup operating inside Chrome, detecting a WEBM network resource',
         shortLabel: 'In Browser',
         theme: 'dark',
       },
       {
-        src: '/assets/aistudio/video_downloader_2_7f5a6d6d.png',
+        src: `${import.meta.env.BASE_URL}assets/aistudio/video_downloader_2_7f5a6d6d.png`,
         alt: 'Close-up of Media Downloader popup UI with tabs and Download, Copy Link, Preview actions',
         caption: 'Close-up of the popup interface with Legal & DRM Protected Only scope notice',
         shortLabel: 'Popup UI',
@@ -392,14 +392,14 @@ export const PROJECTS: ProjectItem[] = [
     ],
     screenshots: [
       {
-        src: '/assets/aistudio/pharmaprimeHomeScreen_77fa8bdc.jpeg',
+        src: `${import.meta.env.BASE_URL}assets/aistudio/pharmaprimeHomeScreen_77fa8bdc.jpeg`,
         alt: 'PharmaPrime Admin Panel drawer and dashboard showing employees, managers, and attendance',
         caption: 'Admin panel drawer providing Leave Applications, Manage Doctors, Products, and Analytics',
         shortLabel: 'Admin Panel',
         theme: 'light',
       },
       {
-        src: '/assets/aistudio/pharmaPrime_3d4248c5.png',
+        src: `${import.meta.env.BASE_URL}assets/aistudio/pharmaPrime_3d4248c5.png`,
         alt: 'PharmaPrime mobile app splash screen with brand logo',
         caption: 'PharmaPrime mobile application branding and launch screen',
         shortLabel: 'Splash',
