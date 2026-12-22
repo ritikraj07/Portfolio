@@ -84,7 +84,7 @@ export const PROFILE = {
   heroDescription:
     'I build modern applications, scalable backend systems and interactive digital experiences. I enjoy transforming ideas into products that solve real problems.',
   location: 'Delhi, India',
-  email: 'ritikra3rrr@gmail.com',
+  email: 'dev.ritikraj.07@gmail.com',
   portrait: `${import.meta.env.BASE_URL}assets/aistudio/my_pic_1_dd0293ea.jpeg`,
   portraitAlt: 'Portrait of Ritik Raj, Software Developer',
   socials: {
